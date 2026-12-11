@@ -1,10 +1,8 @@
 <div align="center">
 
-# Hey, I'm Gabriel 👋
+# Hey, I'm Gabriel 👋 Gatineau, QC 🇨🇦 · [LinkedIn](https://www.linkedin.com/in/gabriel-belley-forand/)
 
 **I write software, lead the people who write software, and occasionally write software to avoid doing things by I don't want to do.**
-
-Gatineau, QC 🇨🇦 · [LinkedIn](https://www.linkedin.com/in/gabriel-belley-forand/)
 
 </div>
 
