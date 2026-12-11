@@ -2,21 +2,11 @@
 
 # Hey, I'm Gabriel 👋
 
-**I write software, lead the people who write software, and occasionally write software to avoid doing things by hand.**
+**I write software, lead the people who write software, and occasionally write software to avoid doing things by I don't want to do.**
 
 Gatineau, QC 🇨🇦 · [LinkedIn](https://www.linkedin.com/in/gabriel-belley-forand/)
 
 </div>
-
----
-
-I started in 2016 on a tech support line and slowly talked my way into the codebase. Since then
-I've gone from developer to senior dev to managing a team to solutions architect. These days I'm a **Team Lead in Software Development at
-Blue Cross Quebec**, and I co-founded **Zeptile Software Inc.**, where we build custom software for
-whatever problem people bring us.
-
-On my own time I mostly fix tiny annoyances with a lot more engineering than they need. If a thing
-needs refreshing, clicking, checking or reminding, I'll probably end up writing a bot for it.
 
 ```yaml
 currently:   leading a dev team, shipping side projects nobody asked for
