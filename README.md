@@ -33,6 +33,4 @@ ask_me_about: Docker, Go, .NET, cloud stuff, or why my tmux config is like that
 
 ---
 
-*Gatineau, QC 🇨🇦 · [LinkedIn](https://www.linkedin.com/in/gabriel-belley-forand/)*
-
 </div>
