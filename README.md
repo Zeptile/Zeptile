@@ -23,7 +23,7 @@ needs refreshing, clicking, checking or reminding, I'll probably end up writing 
 ```yaml
 currently:   leading a dev team, shipping side projects nobody asked for
 daily_driver: Arch + Hyprland on a MacBook (yes, really)
-fuelled_by:  coffee, badminton, and a stubborn refusal to do things manually
+fuelled_by:  coffee, crossfit, and a stubborn refusal to do things manually
 ask_me_about: Docker, Go, .NET, cloud stuff, or why my tmux config is like that
 ```
 
